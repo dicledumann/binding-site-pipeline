@@ -1,4 +1,4 @@
-# Comparing Protein–Ligand Binding Sites Across Distance Cutoffs and Atom Selections
+# A Python Pipeline for Comparing Protein–Ligand Binding Sites Across Distance Cutoffs and Atom Selections
 
 **INF112 / MBG624 – Python Term Project (Fall 2026) – Group 14**
 Altun Tokan · Arda Emrullah Pırtıcı · Dicle Gülsüm Duman · Sude Karaoğlan · Raziye Kartal
