@@ -36,7 +36,15 @@ binding-site-pipeline/
 │   └── check2_pipeline_vs_original_script.csv
 ├── results/                      CSV output tables
 ├── figures/                      PNG figures
-└── tests/test_synthetic.py       test on a small hand-built structure with known distances
+├── docs/                         short notes for each module
+│   ├── module_structure_loading.md   (a) structure loading
+│   ├── module_contacts.md            (b) atom selection + contact detection
+│   ├── module_comparison.md          (c) Jaccard index and distance statistics
+│   ├── module_run_pipeline.md        (d) run_pipeline.py and validate.py
+│   └── module_visualization.md       (e) figures
+└── tests/
+    ├── test_synthetic.py             test on a small hand-built structure with known distances
+    └── test_contacts_edge_cases.py   edge cases of contact detection (cutoff limit, empty input, hydrogens)
 ```
 
 ## Data
