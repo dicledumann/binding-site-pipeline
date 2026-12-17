@@ -12,6 +12,20 @@ found we then compute the minimum Euclidean distance with numpy.linalg.norm:
 
     d(a, b) = sqrt((xa - xb)^2 + (ya - yb)^2 + (za - zb)^2)
     d_min(residue) = smallest d between a selected residue atom and a ligand atom
+
+Why a KD-tree?
+    A brute-force search compares every protein atom with every ligand atom:
+    for complex3 that is 2,370 x 28 = about 66,000 distances per
+    cutoff. A KD-tree sorts the protein atoms by their x, y and z coordinates
+    once, so for each ligand atom only the atoms in the nearby region of space
+    are checked. The result is the same (see brute_force_residues() and
+    validate.py), but far fewer distances have to be calculated.
+
+Edge cases (tested in tests/test_contacts_edge_cases.py):
+    - an atom exactly at the cutoff counts as a contact (d <= cutoff);
+    - empty protein or ligand atom lists return an empty list, not an error;
+    - hydrogen atoms are never selected.
+
 """
 
 import numpy as np
