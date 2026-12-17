@@ -1,13 +1,13 @@
 """
 Module (c): Binding-site comparison.
 
-Each setting gives a SET of binding-site residues. We compare it with the
-residue set of the reference setting using set operations (as in the course's
-gene-list exercise) and the Jaccard index:
+This module compares binding-site residue sets obtained from different 
+parameter settings with a reference setting using set operations and the 
+Jaccard similarity index:
 
     J(A, B) = |A ∩ B| / |A ∪ B|
 
-J = 1 -> identical binding sites, J = 0 -> no residue in common.
+J = 1 -> identical binding sites, J = 0 -> no shared residues.
 Distance statistics use numpy.median and numpy.ptp (ptp = max - min = range).
 """
 
