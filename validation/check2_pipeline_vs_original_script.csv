@@ -1,0 +1,13 @@
+selection,cutoff,n_pipeline,n_original_amino_acids,amino_acids_identical,only_in_pipeline,only_in_original,original_non_protein_hits
+CA,3.0,0,0,True,,,
+CA,4.0,6,6,True,,,
+CA,5.0,12,12,True,,,
+CA,6.0,17,17,True,,,
+backbone,3.0,2,2,True,,,
+backbone,4.0,9,9,True,,,A:HOH4119
+backbone,5.0,16,16,True,,,A:HOH4119
+backbone,6.0,21,21,True,,,A:HOH4103;A:HOH4119
+heavy,3.0,3,3,True,,,
+heavy,4.0,17,17,True,,,A:HOH4119
+heavy,5.0,21,21,True,,,A:HOH4119
+heavy,6.0,26,26,True,,,A:HOH4103;A:HOH4119

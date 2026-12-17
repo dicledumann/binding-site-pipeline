@@ -1,0 +1,4 @@
+complex_id,pdb_file,ligand_resname,ligand_chain,ligand_resnum,description
+complex3,data/complex3.pdb,7GX,,,JAK2 kinase domain with indazole inhibitor 7GX (PDB 5TQ5; course structure complex3)
+5TQ4,data/5TQ4.pdb,7GY,,,JAK2 kinase domain with related indazole inhibitor 7GY
+1HSG,data/1HSG.pdb,MK1,,,HIV-1 protease dimer with indinavir (MK1)
